@@ -53,6 +53,9 @@ I'm always happy to connect with developers, exchange ideas, and collaborate on 
   <a href="https://x.com/woninnnn">
     <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/>
   </a>
+  <a href="https://substack.com/@woninn">
+  <img src="https://img.shields.io/badge/Substack-000000?style=flat-square&logo=substack&logoColor=white" alt="Substack"/>
+</a>
   <a href="https://medium.com/@soumyasagarnayak351">
     <img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/>
   </a>
