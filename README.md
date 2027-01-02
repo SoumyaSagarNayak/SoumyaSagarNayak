@@ -1,10 +1,6 @@
 
 <h1 align="center">Hey, I'm Soumya Sagar Nayak</h1> 
 
-<h2 align="center">
-  <strong>Software Engineer | CSE Undergraduate | Problem Solver</strong>
-</h2>
- 
 ### About Me
 <p>
   Software Engineer | Developer | Problem Solver
